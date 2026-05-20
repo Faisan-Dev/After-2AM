@@ -1,0 +1,8 @@
+{
+  "name": "After 2AM",
+  "description": "A cinematic, immersive digital diary and safe space designed like a rainy midnight room in Neon Tokyo. Features writing diaries, custom emotional states, music embeds, memory capsules to the future, and AI emotional reflection guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
